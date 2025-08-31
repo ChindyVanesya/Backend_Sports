@@ -1,2 +1,32 @@
 *
 !.gitignore
+# Laravel & PHP
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/logs
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/views
+
+# Environment
+.env
+.env.backup
+.phpunit.result.cache
+.phpunit.cache
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+*.sublime-workspace
+*.sublime-project
+
+# Others
+/public/hot
+Homestead.yaml
+Homestead.json
+/.vagrant
+

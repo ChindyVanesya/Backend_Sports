@@ -81,7 +81,7 @@ class AuthKategori extends Controller
         return response()->json([
           'massage'=> 'kategori ditemukan'
         ], 404);
-      }
+      }   
 
       // hapus gambar nya
       if($kategoriLapangan->gambar && Storage::disk('public')->exists($kategoriLapangan->gambar)){
